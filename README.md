@@ -22,6 +22,16 @@
 
 ---
 
+## 🌍 For Listeners Everywhere
+
+VEXON MUSIC is made in Bangladesh and built for music lovers anywhere. The interface is available in **English and বাংলা (Bangla)**, and everything works fully offline — no streaming, no sign-up, no ads.
+
+- 🔒 **Private by design** — your music stays on your phone. VEXON MUSIC plays the audio files already on your device; no account is needed and nothing is streamed or downloaded.
+- 🎧 **Made for your library** — equaliser, lyrics, playlists, favourites and gapless playback for the songs you already own.
+- 💬 **Support & feedback** — found a bug or have an idea? Open an issue on [GitHub Issues](https://github.com/saha-likhon/VEXON-MUSIC/issues), or visit the [official website](https://saha-likhon.github.io/VEXON-MUSIC/) for downloads and updates.
+
+---
+
 ## ⬇️ Download VEXON MUSIC v3.0.3 (free APK)
 
 | | |
