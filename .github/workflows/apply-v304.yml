@@ -1,0 +1,23 @@
+name: Apply v3.0.4 source
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract sanitized v3.0.4 source over repo
+        run: |
+          unzip -o vexon-music-v304-source.zip -d /tmp/v304
+          rsync -a --exclude '.git/' /tmp/v304/ ./
+          rm -f vexon-music-project.zip
+          cp vexon-music-v304-source.zip vexon-music-project.zip
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "VEXON MUSIC v3.0.4: bug fixes, new features, English-only UI, new website and README"
+          git push
