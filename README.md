@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://github.com/saha-likhon/VEXON-MUSIC/releases/latest/download/VexonMusic.apk"><img src="https://img.shields.io/badge/Download-APK-D0021A?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"></a>
   <a href="https://github.com/saha-likhon/VEXON-MUSIC/releases"><img src="https://img.shields.io/badge/All-Releases-0A0A0C?style=for-the-badge&logo=github&logoColor=white" alt="All releases"></a>
-  <a href="https://saha-likhon.github.io/VEXON-MUSIC/"><img src="https://img.shields.io/badge/Website-VEXON%20MUSIC-0A0A0C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://vexonmusic.asf.run/"><img src="https://img.shields.io/badge/Website-VEXON%20MUSIC-0A0A0C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <img src="https://img.shields.io/badge/Ads-None-D0021A?style=for-the-badge" alt="No ads">
   <img src="https://img.shields.io/badge/Works-Offline-0A0A0C?style=for-the-badge" alt="Works offline">
   <img src="https://img.shields.io/badge/Android-8.0%2B-0A0A0C?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0 or newer">
@@ -30,7 +30,7 @@
 | **Latest version** | v3.0.4 |
 | **Download** | [**VexonMusic.apk**](https://github.com/saha-likhon/VEXON-MUSIC/releases/latest/download/VexonMusic.apk) |
 | **All versions** | [GitHub Releases](https://github.com/saha-likhon/VEXON-MUSIC/releases) |
-| **Website** | [saha-likhon.github.io/VEXON-MUSIC](https://saha-likhon.github.io/VEXON-MUSIC/) |
+| **Website** | [vexonmusic.asf.run](https://vexonmusic.asf.run/) |
 | **Package** | `com.likhon.totomusic` |
 | **Requires** | Android 8.0 (API 26) or newer |
 | **Price** | Free — no ads, no subscription, no locked features |
