@@ -1,27 +1,13 @@
 name: Build VEXON MUSIC APK
 on:
-  push:
-    branches: [ main, master ]
-    paths-ignore:
-      - 'README.md'
-      - 'website/**'
-      - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unzip project if needed
-        run: |
-          if [ -f vexon-music-project.zip ] && [ ! -f settings.gradle.kts ]; then
-            unzip -o vexon-music-project.zip
-          fi
-          if [ -f toto-music-project.zip ] && [ ! -f settings.gradle.kts ]; then
-            unzip -o toto-music-project.zip
-          fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -33,17 +19,23 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Build debug APK
-        run: gradle assembleDebug --stacktrace
+      - name: Decode keystore if provided
+        env:
+          VEXON_KEYSTORE_BASE64: ${{ secrets.VEXON_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$VEXON_KEYSTORE_BASE64" ]; then
+            echo "$VEXON_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/vexon-release.jks"
+            echo "VEXON_KEYSTORE_PATH=$RUNNER_TEMP/vexon-release.jks" >> "$GITHUB_ENV"
+          fi
+      - name: Build release APK
+        env:
+          VEXON_KEYSTORE_PASSWORD: ${{ secrets.VEXON_KEYSTORE_PASSWORD }}
+          VEXON_KEY_ALIAS: ${{ secrets.VEXON_KEY_ALIAS }}
+          VEXON_KEY_PASSWORD: ${{ secrets.VEXON_KEY_PASSWORD }}
+        run: gradle assembleRelease --stacktrace
       - name: Rename APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk VexonMusic.apk
+        run: cp app/build/outputs/apk/release/app-release.apk VexonMusic.apk || cp app/build/outputs/apk/release/app-release-unsigned.apk VexonMusic.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: VexonMusic-debug-apk
+          name: VexonMusic-apk
           path: VexonMusic.apk
-      - name: Publish to Releases
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v3.0.3
-          name: VEXON MUSIC v3.0.3
-          files: VexonMusic.apk
