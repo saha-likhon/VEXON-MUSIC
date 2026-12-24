@@ -11,7 +11,7 @@ jobs:
       - name: Extract sanitized v3.0.4 source over repo
         run: |
           unzip -o vexon-music-v304-source.zip -d /tmp/v304
-          rsync -a --exclude '.git/' /tmp/v304/ ./
+          rsync -a --exclude '.git/' --exclude '.github/' /tmp/v304/ ./
           rm -f vexon-music-project.zip
           cp vexon-music-v304-source.zip vexon-music-project.zip
       - name: Commit
