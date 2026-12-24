@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VEXON MUSIC</string>
+    <string name="shortcut_favourites">Play favourites</string>
+    <string name="shortcut_shuffle">Smart shuffle</string>
+    <string name="shortcut_search">Search</string>
+</resources>

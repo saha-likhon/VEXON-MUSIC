@@ -1,266 +1,232 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VEXON MUSIC — Free Offline Music Player for Android | ফ্রি অফলাইন মিউজিক প্লেয়ার</title>
-  <meta name="description" content="VEXON MUSIC is a free offline music player for Android by Rakesh Saha Likhon (Bangladesh). Play your MP3 files with equalizer, lyrics, playlists, lock screen player and Bangla interface. No ads, no account, works fully offline. Download APK v3.0.3.">
-  <meta name="keywords" content="VEXON MUSIC, free Android music player, offline music player, MP3 player for Android, Bangla music player app, Bengali music player, music player no ads, ad-free music player, offline MP3 player APK, music player with equalizer, music player with lyrics, lock screen music player, গান শোনার অ্যাপ, অফলাইন মিউজিক প্লেয়ার, ফ্রি গান প্লেয়ার, বাংলা মিউজিক প্লেয়ার, বিজ্ঞাপন ছাড়া গান শোনার অ্যাপ">
-  <meta name="author" content="Rakesh Saha Likhon">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://saha-likhon.github.io/VEXON-MUSIC/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="VEXON MUSIC">
-  <meta property="og:title" content="VEXON MUSIC — Free Offline Music Player for Android">
-  <meta property="og:description" content="Your music. Your phone. No ads, ever. A free offline MP3 player for Android with equalizer, lyrics, playlists and a Bangla interface. Made in Bangladesh.">
-  <meta property="og:url" content="https://saha-likhon.github.io/VEXON-MUSIC/">
-  <meta property="og:image" content="https://saha-likhon.github.io/VEXON-MUSIC/assets/banner.png">
-  <meta property="og:image:alt" content="VEXON MUSIC — free offline music player for Android, no ads">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:locale:alternate" content="bn_BD">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="VEXON MUSIC — Free Offline Music Player for Android">
-  <meta name="twitter:description" content="Your music. Your phone. No ads, ever. Free offline MP3 player with equalizer, lyrics and Bangla interface.">
-  <meta name="twitter:image" content="https://saha-likhon.github.io/VEXON-MUSIC/assets/banner.png">
-  <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "VEXON MUSIC",
-    "alternateName": "VEXON MUSIC — ফ্রি অফলাইন মিউজিক প্লেয়ার",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "Android 8.0+",
-    "softwareVersion": "3.0.3",
-    "url": "https://saha-likhon.github.io/VEXON-MUSIC/",
-    "downloadUrl": "https://github.com/saha-likhon/VEXON-MUSIC/releases/download/v3.0.3/VexonMusic.apk",
-    "image": "https://saha-likhon.github.io/VEXON-MUSIC/assets/banner.png",
-    "description": "VEXON MUSIC is a free offline music player for Android. Play your MP3 files with equalizer, lyrics, playlists, lock screen player and Bangla interface. No ads, no account.",
-    "inLanguage": ["en", "bn"],
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "author": { "@type": "Person", "name": "Rakesh Saha Likhon", "url": "https://sahalikhon.bro69.workers.dev" }
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VEXON MUSIC: Free offline music player for Android</title>
+<meta name="description" content="Your music. Your phone. No ads, ever. A free, offline music player for Android with no account.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VEXON MUSIC: Your music. Your phone.">
+<meta property="og:description" content="Free offline music player for Android. No ads, no account.">
+<meta property="og:image" content="https://saha-likhon.github.io/VEXON-MUSIC/assets/icon.png">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--red:#D00218;--ink:#0a0a0a;--mute:#5c5c63;--tint:#f3f3f5;--disp:"Bricolage Grotesque",system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:var(--ink);overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #0a6cff;outline-offset:3px}
+h1,h2,h3,.num{font-family:var(--disp);font-weight:800;letter-spacing:-.035em;line-height:1.02;font-optical-sizing:auto;text-wrap:balance}
+h1{font-size:clamp(52px,7.4vw,96px);line-height:.95}
+h2{font-size:clamp(38px,5.2vw,64px)}
+h3{font-size:28px;font-weight:600}
+.wrap{width:min(1160px,100% - 32px);margin:auto}
+section{padding:72px 0}
+header{position:sticky;top:0;z-index:20;padding:calc(10px + env(safe-area-inset-top)) 0 10px}
+nav{position:relative;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 12px;border-radius:99px;background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid #e3e3e6}
+.brand{display:flex;align-items:center;gap:8px;margin-right:auto;font:800 16px var(--disp);white-space:nowrap}
+.brand img{width:32px;height:32px;border-radius:9px}
+.links{display:none;gap:28px;font-size:14px;font-weight:600;margin-right:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:99px;background:var(--red);color:#fff;font-weight:600;border:2px solid var(--red);transition:transform .2s,background .2s}
+.btn:hover{background:#a90113;transform:translateY(-2px)}
+.btn.line{background:none;color:inherit;border-color:currentColor}
+.btn.line:hover{background:rgba(128,128,128,.15)}
+nav .btn{min-height:38px;padding:0 15px;font-size:13px}
+.menu summary{list-style:none;cursor:pointer;font-size:13px;font-weight:600;padding:8px 12px;border-radius:99px;background:var(--tint)}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:calc(100% + 8px);width:220px;background:#fff;border:1px solid #e3e3e6;border-radius:20px;padding:8px}
+.menu div a{display:block;padding:12px 14px;font-weight:600}
+.hero{padding-top:32px}
+.split{display:grid;gap:56px;align-items:center}
+.lead{font-size:19px;color:var(--mute);max-width:40ch;margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stage{position:relative;height:clamp(470px,52vw,660px);background:var(--tint);border-radius:40px;overflow:hidden}
+.phone{background:#111;border:2px solid #77777d;border-radius:34px;padding:7px}
+.phone img{width:100%;height:auto;min-height:160px;object-fit:contain;border-radius:26px}
+.stage .phone{position:absolute;width:52%;max-width:270px}
+.back{left:7%;top:13%;transform:rotate(-7deg)}
+.front{right:7%;top:6%;transform:rotate(4deg)}
+.chip{position:absolute;z-index:2;background:#fff;border-radius:99px;padding:10px 16px;font-size:13px;font-weight:600;border:1px solid #ddd;animation:bob 5s ease-in-out infinite}
+.chip::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:8px}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.strip{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;padding:18px 0;font:600 22px var(--disp)}
+.track{display:inline-flex;animation:run 28s linear infinite}
+.track span{padding-right:44px}.track span::after{content:"●";color:var(--red);font-size:10px;margin-left:44px;vertical-align:middle}
+.strip:hover .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+.head{max-width:640px;margin-bottom:40px}
+.bento{display:grid;gap:16px}
+.card{background:var(--tint);border-radius:28px;padding:28px;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
+.card p{color:var(--mute)}
+.card.ink{background:var(--ink);color:#fff}.card.ink p{color:#b5b5bb}
+.card.red{background:var(--red);color:#fff}.card.red p{color:#fff}
+.card .phone{width:min(220px,82%);margin:0 auto auto}
+.big{font-size:40px}
+.bars{display:flex;gap:10px;height:90px;align-items:flex-end;margin-bottom:auto}
+.bars i{flex:1;background:#fff;border-radius:6px}
+.row{display:grid;gap:36px;align-items:center;padding:36px 0}
+.row .pane{background:var(--tint);border-radius:36px;padding:36px 0}
+.row .phone{width:min(260px,70%);margin:auto}
+.row ul{list-style:none;margin-top:24px}.row li{border-top:1px solid #ddd;padding:13px 0;font-weight:600}
+.stats{background:var(--ink);color:#fff;padding:56px 0}
+.stats .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.num{font-size:clamp(64px,9vw,120px)}.stats p{color:#b5b5bb}
+.quotes{display:grid;gap:16px}
+.quote{border:1.5px solid var(--ink);border-radius:28px;padding:30px}
+.quote p{color:var(--mute);margin-top:14px}
+.steps{list-style:none;display:grid;gap:16px;counter-reset:n}
+.steps li{counter-increment:n;background:var(--tint);border-radius:28px;padding:26px}
+.steps li::before{content:counter(n);display:grid;place-items:center;width:48px;height:48px;border-radius:16px;background:var(--red);color:#fff;font:800 22px var(--disp);margin-bottom:36px}
+.steps p{color:var(--mute);margin-top:8px}
+.faq{display:grid;gap:12px;align-items:start}
+.faq details{background:var(--tint);border-radius:20px;padding:0 22px}
+.faq summary{cursor:pointer;padding:20px 0;font:600 19px var(--disp)}
+.faq details p{color:var(--mute);padding-bottom:20px}
+.final{background:var(--ink);color:#fff;border-radius:40px;padding:64px 24px;text-align:center}
+.final img{width:104px;height:104px;border-radius:28px;margin:0 auto 28px}
+.final .cta{justify-content:center}
+footer{padding:28px 0 calc(40px + env(safe-area-inset-bottom));color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{text-decoration:underline;margin-right:20px}
+@media(min-width:860px){
+.links{display:flex}.menu{display:none}
+.split{grid-template-columns:1fr 1.05fr}
+.bento{grid-template-columns:repeat(12,1fr)}
+.s4{grid-column:span 4}.s5{grid-column:span 5}.s7{grid-column:span 7}.s8{grid-column:span 8}.tall{grid-row:span 2}
+.row{grid-template-columns:1fr 1fr;gap:72px}.row.flip .pane{order:-1}
+.stats .wrap,.steps{grid-template-columns:repeat(4,1fr)}
+.quotes{grid-template-columns:repeat(3,1fr)}
+.faq{grid-template-columns:1fr 1fr}
+}
+@media(max-width:350px){.brand span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.strip{white-space:normal}.track{display:flex;flex-wrap:wrap;padding:0 16px}.track [aria-hidden]{display:none}}
+</style>
 </head>
 <body>
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="#top"><img src="assets/icon.png" alt="" width="32" height="32"><span>VEXON MUSIC</span></a>
+<div class="links"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></div>
+<a class="btn" href="https://github.com/saha-likhon/VEXON-MUSIC/releases/latest/download/VexonMusic.apk">Download</a>
+<details class="menu"><summary>Menu</summary><div><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#install">Install</a><a href="#faq">FAQ</a></div></details>
+</nav></header>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#top">
-        <img src="assets/icon.png" alt="VEXON MUSIC red ghost icon" width="40" height="40">
-        <span>VEXON MUSIC</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">☰</button>
-      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
-        <ul>
-          <li><a href="#download">Download</a></li>
-          <li><a href="#whats-new">What's new</a></li>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#screenshots">Screenshots</a></li>
-          <li><a href="#install">How to install</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#bangla">বাংলা</a></li>
-          <li><a class="nav-cta" href="https://github.com/saha-likhon/VEXON-MUSIC/releases/download/v3.0.3/VexonMusic.apk">Download v3.0.3</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<main>
+<section class="hero" id="top"><div class="wrap split">
+<div>
+<h1>Your music.<br>Your phone.</h1>
+<p class="lead">No ads, ever. A free offline player for the songs already on your Android phone.</p>
+<div class="cta">
+<a class="btn" href="https://github.com/saha-likhon/VEXON-MUSIC/releases/latest/download/VexonMusic.apk">Download APK</a>
+<a class="btn line" href="https://github.com/saha-likhon/VEXON-MUSIC/releases">All releases</a>
+</div>
+</div>
+<div class="stage">
+<div class="phone back"><img src="https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/assets/widget-controls.png" alt="VEXON MUSIC widget controls"></div>
+<div class="phone front"><img src="https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/assets/lock-screen-player.png" alt="VEXON MUSIC lock screen player"></div>
+<span class="chip" style="left:4%;top:5%">No account</span>
+<span class="chip" style="right:4%;top:46%;animation-delay:-2s">5-band EQ</span>
+<span class="chip" style="left:6%;bottom:6%;animation-delay:-3s">Fully offline</span>
+</div>
+</div></section>
 
-  <main>
-  <section class="hero" id="top">
-    <div class="wrap">
-      <img class="hero-icon" src="assets/icon.png" alt="VEXON MUSIC icon — a red ghost wearing headphones" width="110" height="110">
-      <h1>VEXON MUSIC</h1>
-      <p class="tagline">Your music. Your phone. No ads, ever.</p>
-      <p class="tagline-bn" lang="bn">তোমার গান, তোমার ফোন — কোনো বিজ্ঞাপন নেই।</p>
-      <p class="lead">A free offline music player for Android that plays the MP3 and audio files already on your phone. Equalizer, lyrics, playlists, lock screen controls and a Bangla interface — with no ads, no account and no internet needed. Made in Bangladesh by Rakesh Saha Likhon.</p>
-      <div class="hero-actions" id="download">
-        <a class="btn btn-red" href="https://github.com/saha-likhon/VEXON-MUSIC/releases/download/v3.0.3/VexonMusic.apk">⬇ Download v3.0.3 — APK</a>
-        <a class="btn btn-ghost" href="https://github.com/saha-likhon/VEXON-MUSIC/releases">All releases</a>
-        <a class="btn btn-ghost" href="https://github.com/saha-likhon/VEXON-MUSIC">GitHub repo</a>
-      </div>
-      <p class="hero-meta"><span>v3.0.3</span><span>Android 8.0+</span><span>Free</span><span>No ads</span><span>Offline</span><span>EN + বাংলা</span></p>
-      <div class="hero-banner">
-        <img src="assets/banner.png" alt="VEXON MUSIC banner — free offline music player for Android with no ads" width="1600" height="700">
-      </div>
-    </div>
-  </section>
+<div class="strip"><div class="track">
+<span>Free</span><span>No ads</span><span>No account</span><span>Offline</span><span>Android 8.0+</span><span>Apache-2.0</span>
+<span aria-hidden="true">Free</span><span aria-hidden="true">No ads</span><span aria-hidden="true">No account</span><span aria-hidden="true">Offline</span><span aria-hidden="true">Android 8.0+</span><span aria-hidden="true">Apache-2.0</span>
+</div></div>
 
-  <section class="stats" aria-label="VEXON MUSIC at a glance">
-    <div class="wrap stats-grid">
-      <div class="stat"><strong>0</strong><span>ads, ever</span></div>
-      <div class="stat"><strong>100%</strong><span>offline playback</span></div>
-      <div class="stat"><strong>5-band</strong><span>equalizer + EQ profiles</span></div>
-      <div class="stat"><strong>EN + বাংলা</strong><span>interface, Hind Siliguri</span></div>
-      <div class="stat"><strong>v3.0.3</strong><span>latest release</span></div>
-    </div>
-  </section>
+<section id="features"><div class="wrap">
+<div class="head"><h2>Small app. Serious player.</h2></div>
+<div class="bento">
+<article class="card ink s7"><h3 class="big">AI DJ and MoodSync</h3><p>A DJ for your library, and music with your mood in mind.</p></article>
+<article class="card s5 tall"><div class="phone"><img loading="lazy" src="https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/assets/qr-playlist-share.png" alt="QR playlist sharing screen"></div><h3>Share by QR</h3><p>Sends playlist song names only.</p></article>
+<article class="card red s7"><div class="bars" aria-hidden="true"><i style="height:45%"></i><i style="height:75%"></i><i style="height:60%"></i><i style="height:100%"></i><i style="height:70%"></i></div><h3>5-band EQ</h3><p>A profile for each pair of headphones.</p></article>
+<article class="card s4"><h3>Lyrics and visualizer</h3><p>Read the song. See the sound.</p></article>
+<article class="card s4"><h3>Cassette mode and themes</h3><p>Give your player its own look.</p></article>
+<article class="card ink s4"><h3>Ghost Wake</h3><p>An alarm from your music app.</p></article>
+<article class="card s5"><div class="phone"><img loading="lazy" src="https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/assets/vexon-coin.png" alt="Vexon Coin screen"></div><h3>Vexon Coin</h3><p>Inside the app.</p></article>
+<article class="card s7" id="privacy"><h3 class="big">Private by design</h3><p>No ads and no account. Music plays fully offline, and the network is used only for update checks. App lock keeps other people out.</p></article>
+</div>
+</div></section>
 
-  <section id="whats-new">
-    <div class="wrap">
-      <h2>What's new in v3.0.3</h2>
-      <div class="card highlight">
-        <h3>🔊 Keep playing with other apps' sound</h3>
-        <p>Your song no longer pauses when Facebook Reels, YouTube or any other app plays audio — both sounds play together, on every platform. Find the toggle in <strong>Settings → Playback</strong> ("Keep playing with other apps' sound" / <span lang="bn">অন্য অ্যাপের সাউন্ডেও গান চলতে থাকবে</span>). It is <strong>on by default</strong>, applies instantly, and turning it off restores the normal Android behaviour.</p>
-      </div>
-      <p class="muted">Earlier: v3.0.0 brought the Lock Screen Player, Widget Controls, QR Playlist Share, Offline Pack, Battery Saver Mode and Vexon Coin. v2.4.0 added Headphone EQ profiles, Shake to Next, font styles, Intro Skip, Pomodoro + Music and the EN | বাং language switch.</p>
-    </div>
-  </section>
+<section><div class="wrap">
+<div class="row">
+<div><h2>Locked phone. Full control.</h2><p class="lead">Your player is right on the lock screen.</p><ul><li>Headphone auto pause and play</li><li>Pocket mode</li><li>Battery saver</li></ul></div>
+<div class="pane"><div class="phone"><img loading="lazy" src="https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/assets/lock-screen-player.png" alt="Playback controls on a locked phone"></div></div>
+</div>
+<div class="row flip">
+<div><h2>Home screen, handled.</h2><p class="lead">Control playback from the widget.</p><ul><li>Playlists, favourites and search</li><li>Keeps playing alongside other apps’ sound</li><li>Offline pack</li></ul></div>
+<div class="pane"><div class="phone"><img loading="lazy" src="https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/assets/widget-controls.png" alt="Home screen widget"></div></div>
+</div>
+</div></section>
 
-  <section id="features" class="alt">
-    <div class="wrap">
-      <h2>Features</h2>
-      <img class="wide-img" src="assets/features.png" alt="VEXON MUSIC features — equalizer, lyrics, visualizer, playlists and offline playback" width="1600" height="640" loading="lazy">
-      <div class="grid">
-        <article class="card"><h3>🎧 Playback, your way</h3><ul>
-          <li>Keep playing with other apps' sound (v3.0.3)</li>
-          <li>Lock Screen Player + notification controls</li>
-          <li>Home-screen widget, several styles</li>
-          <li>Headphone unplug auto-pause / plug-in auto-play</li>
-          <li>Gapless playback, resume last song, speed control</li>
-          <li>Shake to Next, Clap to Play, Intro Skip</li>
-          <li>Battery Saver Mode and Pocket Mode</li>
-        </ul></article>
-        <article class="card"><h3>🤖 Smart listening — offline</h3><ul>
-          <li>AI DJ mixes from your plays and favourites</li>
-          <li>MoodSync — pick a mood, get a matching queue</li>
-          <li>Music DNA and listening stats</li>
-          <li>Song of the Day from your library</li>
-          <li>Everything computed on your phone, no internet</li>
-        </ul></article>
-        <article class="card"><h3>🎛️ Sound &amp; visuals</h3><ul>
-          <li>5-band equalizer with presets</li>
-          <li>Per-headphone EQ profiles</li>
-          <li>Lyrics from .lrc / .txt, size + timing control</li>
-          <li>Live visualizer in several styles</li>
-          <li>Dynamic colours from album art</li>
-          <li>Now Playing styles, HD/lossless badges</li>
-        </ul></article>
-        <article class="card"><h3>📂 Your library</h3><ul>
-          <li>Favourites with endless favourites loop</li>
-          <li>Songs, albums, artists, genres, folders</li>
-          <li>Fast search, sorting, multi-select</li>
-          <li>Playlists — create and import</li>
-          <li>QR Playlist Share (song names only, never audio)</li>
-          <li>Offline Pack for journeys with no network</li>
-          <li>Hide call recordings, excluded folders</li>
-        </ul></article>
-        <article class="card"><h3>🇧🇩 Bangla-first, personal</h3><ul>
-          <li>English + বাংলা interface, one-tap switch</li>
-          <li>Hind Siliguri and other font styles</li>
-          <li>Themes, accent colours, light/dark mode</li>
-          <li>Profile with your name and photo</li>
-          <li>App Lock — PIN + fingerprint/face unlock</li>
-        </ul></article>
-        <article class="card"><h3>👻 Just for fun</h3><ul>
-          <li>Vexon Coin — earn while you listen, spend on cosmetics</li>
-          <li>Cassette Mode, Pookie Mode, Spider Mode</li>
-          <li>Ghost Wake alarm that fades your song in</li>
-          <li>Pomodoro + Music focus timer</li>
-          <li>A little red ghost who keeps you company</li>
-        </ul></article>
-      </div>
-    </div>
-  </section>
+<div class="stats"><div class="wrap">
+<div><div class="num">0</div><p>ads</p></div>
+<div><div class="num">0</div><p>accounts needed</p></div>
+<div><div class="num">5</div><p>EQ bands</p></div>
+<div><div class="num">8.0</div><p>Android version or newer</p></div>
+</div></div>
 
-  <section id="screenshots">
-    <div class="wrap">
-      <h2>Screenshots</h2>
-      <img class="wide-img" src="assets/screenshots.png" alt="VEXON MUSIC screenshots — lock screen player, widget controls, QR playlist share and offline pack" width="1600" height="760" loading="lazy">
-    </div>
-  </section>
+<section><div class="wrap quotes">
+<article class="quote"><h3>Your files are the library.</h3><p>Plays MP3 and audio files already on your phone.</p></article>
+<article class="quote"><h3>No signal? No problem.</h3><p>Your music plays without a connection.</p></article>
+<article class="quote"><h3>The code is open.</h3><p>Released under Apache-2.0 and available on GitHub.</p></article>
+</div></section>
 
-  <section id="install" class="alt">
-    <div class="wrap">
-      <h2>How to install</h2>
-      <ol class="steps">
-        <li>Tap <strong>Download v3.0.3 — APK</strong> above (or get it from the <a href="https://github.com/saha-likhon/VEXON-MUSIC/releases/tag/v3.0.3">v3.0.3 release page</a>).</li>
-        <li>Open the downloaded <code>VexonMusic.apk</code> file.</li>
-        <li>If Android asks, allow installing from your browser or files app.</li>
-        <li>Open <strong>VEXON MUSIC</strong>, allow access to your music, and press play. 🎵</li>
-      </ol>
-      <p class="muted">Requires Android 8.0 or above. Updates install over the old version — your playlists and favourites stay. The app also checks for new versions itself.</p>
-    </div>
-  </section>
+<section><div class="wrap">
+<div class="head"><h2>What's new in v3.0.4</h2><p class="lead">Bug fixes and new features, out now.</p></div>
+<div class="bento">
+<article class="card ink s4"><h3>No-repeat shuffle</h3></article>
+<article class="card s4"><h3>Instant position sync</h3></article>
+<article class="card s4"><h3>Jump to current song</h3></article>
+<article class="card s5"><h3>Exact resume</h3></article>
+<article class="card red s7"><h3>Smarter suggestions</h3></article>
+</div>
+</div></section>
 
-  <section id="faq">
-    <div class="wrap">
-      <h2>Frequently asked questions</h2>
-      <details><summary>What is VEXON MUSIC?</summary><p>VEXON MUSIC is a free offline music player for Android by Rakesh Saha Likhon from Bangladesh. It plays the MP3 and audio files already stored on your phone — no ads, no account, no internet needed.</p></details>
-      <details><summary>Is VEXON MUSIC really free?</summary><p>Yes. No ads, no subscription and no locked features. Every feature is free for everyone.</p></details>
-      <details><summary>Does it work offline?</summary><p>Yes, completely. VEXON MUSIC is an offline MP3 player for your own music files. It only uses the network to check whether a new app version is available.</p></details>
-      <details><summary>Can it download songs from YouTube or stream music online?</summary><p>No. VEXON MUSIC does not stream or download songs — it is a player for the music already on your phone. That is exactly why it works anywhere, even with no network.</p></details>
-      <details><summary>Why does my music pause when I open Facebook or YouTube?</summary><p>That is Android's audio-focus system. Since v3.0.3, VEXON MUSIC solves it: the "Keep playing with other apps' sound" setting (Settings → Playback, on by default) keeps your song playing alongside audio from Facebook Reels, YouTube or any other app.</p></details>
-      <details><summary>How do I download the VEXON MUSIC APK?</summary><p>Tap the Download button at the top of this page, or go to the <a href="https://github.com/saha-likhon/VEXON-MUSIC/releases/tag/v3.0.3">v3.0.3 release</a> and download <code>VexonMusic.apk</code>. Then open the file and allow installation if Android asks.</p></details>
-      <details><summary>Which Android version do I need?</summary><p>Android 8.0 or above.</p></details>
-      <details><summary>Is there a Bangla interface?</summary><p>Yes. VEXON MUSIC has an English and বাংলা interface with a one-tap EN | বাং switch, and uses the Hind Siliguri font for beautiful Bengali text.</p></details>
-      <details><summary>Does it have an equalizer and lyrics?</summary><p>Yes — a 5-band equalizer with presets and headphone EQ profiles, plus lyrics you can add or import from .lrc / .txt files with adjustable size and timing.</p></details>
-      <details><summary>How do I update VEXON MUSIC?</summary><p>The app checks for updates itself. You can also download the newest APK from the <a href="https://github.com/saha-likhon/VEXON-MUSIC/releases">Releases</a> page — it installs over the old version and keeps your playlists and favourites.</p></details>
-      <details><summary>Who made VEXON MUSIC?</summary><p>Rakesh Saha Likhon, a student developer from Bangladesh. More of his work is on his <a href="https://sahalikhon.bro69.workers.dev">portfolio</a>.</p></details>
-    </div>
-  </section>
+<section id="install"><div class="wrap">
+<div class="head"><h2>Install in four steps</h2></div>
+<ol class="steps">
+<li><h3>Download</h3><p>Get the APK on your phone.</p></li>
+<li><h3>Open</h3><p>Tap the file in Downloads.</p></li>
+<li><h3>Allow</h3><p>If Android asks, permit installs from that app.</p></li>
+<li><h3>Play</h3><p>Allow audio access and pick a song.</p></li>
+</ol>
+</div></section>
 
-  <section id="bangla" class="alt" lang="bn">
-    <div class="wrap">
-      <h2>VEXON MUSIC — ফ্রি অফলাইন মিউজিক প্লেয়ার</h2>
-      <p><strong>VEXON MUSIC হলো Android-এর জন্য একটি ফ্রি অফলাইন মিউজিক প্লেয়ার — তোমার ফোনে থাকা MP3 আর অডিও গানগুলোই বাজায়, কোনো বিজ্ঞাপন ছাড়া, কোনো অ্যাকাউন্ট ছাড়া, ইন্টারনেট ছাড়াই।</strong> বিজ্ঞাপন ছাড়া গান শোনার অ্যাপ খুঁজছো, কিংবা বাংলা ইন্টারফেসসহ একটি সহজ গান প্লেয়ার চাও — VEXON MUSIC তোমার জন্যই।</p>
-      <div class="hero-actions">
-        <a class="btn btn-red" href="https://github.com/saha-likhon/VEXON-MUSIC/releases/download/v3.0.3/VexonMusic.apk">⬇ v3.0.3 ডাউনলোড — APK</a>
-        <a class="btn btn-ghost" href="https://github.com/saha-likhon/VEXON-MUSIC/releases">সব সংস্করণ</a>
-      </div>
-      <h3>v3.0.3-এ নতুন</h3>
-      <p>🔊 <strong>অন্য অ্যাপের সাউন্ডেও গান চলতে থাকবে</strong> — ফেসবুক রিলস, ইউটিউব বা অন্য যেকোনো অ্যাপে অডিও বাজলেও তোমার গান pause হবে না, দুইটার সাউন্ড একসাথেই চলবে। অপশনটা আছে Settings → Playback-এ, ডিফল্ট অন থাকে।</p>
-      <h3>ফিচারসমূহ</h3>
-      <ul class="bn-list">
-        <li>🔒 লক স্ক্রিন প্লেয়ার ও হোম স্ক্রিন উইজেট</li>
-        <li>🎧 হেডফোন খুললে অটো পজ, লাগালে অটো প্লে; গ্যাপলেস প্লেব্যাক</li>
-        <li>🤖 AI DJ ও MoodSync — সবই অফলাইনে, তোমার নিজের গান থেকে</li>
-        <li>🎛️ 5-band Equalizer, হেডফোন EQ প্রোফাইল, লিরিক্স, Live Visualizer</li>
-        <li>❤️ ফেভারিট, প্লেলিস্ট, অ্যালবাম, শিল্পী, ফোল্ডার; QR Playlist Share</li>
-        <li>📴 Offline Pack, কল রেকর্ডিং লুকানো, দ্রুত সার্চ</li>
-        <li>🇧🇩 English + বাংলা ইন্টারফেস, Hind Siliguri ফন্ট, থিম ও অ্যাকসেন্ট রঙ</li>
-        <li>🪙 Vexon Coin, Cassette/Pookie/Spider Mode, Ghost Wake অ্যালার্ম, Pomodoro টাইমার</li>
-        <li>🔐 App Lock — PIN ও ফিঙ্গারপ্রিন্ট/ফেস আনলক</li>
-      </ul>
-      <h3>সাধারণ প্রশ্ন</h3>
-      <details><summary>VEXON MUSIC কী?</summary><p>এটি বাংলাদেশের রাকেশ সাহা লিখনের তৈরি Android-এর ফ্রি অফলাইন মিউজিক প্লেয়ার। ফোনে থাকা গানগুলোই বাজায় — বিজ্ঞাপন নেই, অ্যাকাউন্ট লাগে না, ইন্টারনেট লাগে না।</p></details>
-      <details><summary>সত্যিই ফ্রি তো? অফলাইনে চলবে?</summary><p>হ্যাঁ, সম্পূর্ণ ফ্রি এবং পুরোপুরি অফলাইন। কোনো বিজ্ঞাপন বা সাবস্ক্রিপশন নেই। নেটওয়ার্ক শুধু নতুন সংস্করণ আছে কিনা দেখতে ব্যবহার হয়।</p></details>
-      <details><summary>ইউটিউব থেকে গান ডাউনলোড বা অনলাইনে শোনা যাবে?</summary><p>না। VEXON MUSIC অনলাইনে গান শোনায় বা ডাউনলোড করে না — এটি ফোনে থাকা গানের প্লেয়ার। তাই নেটওয়ার্ক না থাকলেও সবসময় চলে।</p></details>
-      <details><summary>ফেসবুক/ইউটিউব চালালে গান থেমে যায় কেন?</summary><p>v3.0.3 থেকে সমাধান এসেছে: "অন্য অ্যাপের সাউন্ডেও গান চলতে থাকবে" অপশনটি (Settings → Playback, ডিফল্ট অন) চালু থাকলে যেকোনো অ্যাপের অডিওর পাশাপাশি তোমার গানও চলতে থাকবে।</p></details>
-      <details><summary>APK ডাউনলোড ও ইনস্টল করবো কীভাবে?</summary><p>উপরের ডাউনলোড বাটনে চাপ দিয়ে <code>VexonMusic.apk</code> নামাও, ফাইলটি খোলো, Android অনুমতি চাইলে ইনস্টলের অনুমতি দাও। Android 8.0 বা তার উপরে লাগবে।</p></details>
-      <details><summary>কে বানিয়েছে?</summary><p>বাংলাদেশের ছাত্র ডেভেলপার <strong>রাকেশ সাহা লিখন</strong>। তার আরও কাজ দেখো <a href="https://sahalikhon.bro69.workers.dev">পোর্টফোলিওতে</a>।</p></details>
-    </div>
-  </section>
+<section id="faq"><div class="wrap">
+<div class="head"><h2>Good questions</h2></div>
+<div class="faq">
+<details><summary>Does it stream or download from YouTube?</summary><p>No. There is no YouTube streaming or downloading. It plays audio files already on your phone.</p></details>
+<details><summary>Is it free?</summary><p>Yes, with no ads and no account.</p></details>
+<details><summary>Does it need the internet?</summary><p>Only to check for updates.</p></details>
+<details><summary>Which Android versions work?</summary><p>Android 8.0 and newer.</p></details>
+<details><summary>Does QR sharing send audio?</summary><p>No, only song names.</p></details>
+<details><summary>Who makes it?</summary><p>Developer Rakesh Saha Likhon.</p></details>
+</div>
+</div></section>
 
-  <section class="cta-band">
-    <div class="wrap">
-      <h2>Ready to listen without ads?</h2>
-      <p>Download VEXON MUSIC v3.0.3 free — your music, your phone, no ads ever.</p>
-      <a class="btn btn-red" href="https://github.com/saha-likhon/VEXON-MUSIC/releases/download/v3.0.3/VexonMusic.apk">⬇ Download v3.0.3 — APK</a>
-    </div>
-  </section>
-  </main>
+<section><div class="wrap final">
+<img loading="lazy" src="assets/icon.png" alt="VEXON MUSIC ghost icon" width="104" height="104">
+<h2>Press play on your own music.</h2>
+<div class="cta">
+<a class="btn" href="https://github.com/saha-likhon/VEXON-MUSIC/releases/latest/download/VexonMusic.apk">Download APK</a>
+<a class="btn line" href="https://github.com/saha-likhon/VEXON-MUSIC/releases">All releases</a>
+</div>
+</div></section>
+</main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <img src="assets/icon.png" alt="VEXON MUSIC red ghost icon" width="56" height="56">
-      <p><strong>VEXON MUSIC</strong> · Turning ideas into apps, without the ads.</p>
-      <nav aria-label="Footer">
-        <a href="https://github.com/saha-likhon/VEXON-MUSIC">GitHub</a>
-        <a href="https://github.com/saha-likhon/VEXON-MUSIC/releases">Releases</a>
-        <a href="https://sahalikhon.bro69.workers.dev">Portfolio</a>
-        <a href="https://facebook.com/61596651281388">Facebook</a>
-        <a href="https://instagram.com/saha006">Instagram</a>
-        <a href="https://www.linkedin.com/in/rakesh-saha-likhon-8a9232452">LinkedIn</a>
-      </nav>
-      <p class="muted">Made with ❤️ in Bangladesh by <strong>Rakesh Saha Likhon</strong> · VEXON MUSIC v3.0.3 · Free offline music player for Android</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+<footer><div class="wrap">
+<p><a href="https://github.com/saha-likhon/VEXON-MUSIC">GitHub</a><a href="https://github.com/saha-likhon/VEXON-MUSIC/releases">Releases</a><a href="https://sahalikhon.is-a.dev/">Portfolio</a></p>
+<p>Made by Rakesh Saha Likhon. Apache-2.0 licence.</p>
+</div></footer>
+<script>
+var m=document.querySelector('.menu');
+m.addEventListener('click',function(e){if(e.target.tagName==='A')m.open=false});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')m.open=false});
+</script>
 </body>
 </html>

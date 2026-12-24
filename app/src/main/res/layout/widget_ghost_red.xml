@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp" android:background="@drawable/widget_bg_ghost">
+    <ImageView android:id="@+id/widget_art" android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/toto_icon" android:scaleType="centerCrop" android:contentDescription="Album art" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="10dp">
+        <TextView android:id="@+id/widget_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="VEXON MUSIC" android:fontFamily="@font/hind_siliguri_bold" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" />
+        <TextView android:id="@+id/widget_artist" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="#CFC6E8" android:textSize="12sp" android:maxLines="1" android:ellipsize="end" />
+        <TextView android:id="@+id/widget_showcase" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="• • • • •" android:fontFamily="@font/hind_siliguri_bold" android:textColor="#E30613" android:textSize="10sp" android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+    <TextView android:id="@+id/widget_fav" android:layout_width="36dp" android:layout_height="48dp" android:gravity="center" android:text="♡" android:textColor="#FFFFFF" android:textSize="18sp" />
+    <TextView android:id="@+id/widget_prev" android:layout_width="36dp" android:layout_height="48dp" android:gravity="center" android:text="⏮" android:textColor="#FFFFFF" android:textSize="18sp" />
+    <TextView android:id="@+id/widget_play" android:layout_width="44dp" android:layout_height="48dp" android:gravity="center" android:text="▶" android:textColor="#FFFFFF" android:textSize="20sp" />
+    <TextView android:id="@+id/widget_next" android:layout_width="36dp" android:layout_height="48dp" android:gravity="center" android:text="⏭" android:textColor="#FFFFFF" android:textSize="18sp" />
+</LinearLayout>
