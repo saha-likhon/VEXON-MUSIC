@@ -9,7 +9,7 @@
   <a href="https://vexonmusic.asf.run/"><img src="https://img.shields.io/badge/Website-VEXON%20MUSIC-0A0A0C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <img src="https://img.shields.io/badge/Ads-None-D0021A?style=for-the-badge" alt="No ads">
   <img src="https://img.shields.io/badge/Works-Offline-0A0A0C?style=for-the-badge" alt="Works offline">
-  <img src="https://img.shields.io/badge/Android-8.0%2B-0A0A0C?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0 or newer">
+  <img src="https://img.shields.io/badge/Android-8.0%2B-0A0A0C?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0 or newer">   <a href="https://www.opensourceplaystore.com/app/vexon-music/"><img src="https://img.shields.io/badge/Open_Source_Play_Store-Get_it-0A0A0C?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Open Source Play Store"></a> <a href="https://appteka.store/app/ee9r353025"><img src="https://img.shields.io/badge/Appteka-Get_it-D0021A?style=for-the-badge&logo=android&logoColor=white" alt="Get it on Appteka"></a> <a href="https://github.com/pcqpcq/open-source-android-apps/blob/master/categories/multi_media.md"><img src="https://img.shields.io/badge/pcqpcq-Open--Source_Android_Apps-0A0A0C?style=for-the-badge&logo=github&logoColor=white" alt="Listed in pcqpcq open-source Android apps"></a> <a href="https://github.com/MoonWalker440/Music-Megathread"><img src="https://img.shields.io/badge/Music--Megathread-Listed-D0021A?style=for-the-badge&logo=github&logoColor=white" alt="Listed in Music-Megathread"></a>
 </p>
 
 <p align="center"><b>Your music. Your phone. No ads, ever.</b></p>
